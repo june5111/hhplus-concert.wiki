@@ -49,7 +49,7 @@
 
 | Method | URI | Description         |
 |-----|-----|---------------------|
-| POST |/concert/waiting/register| 대기열 등록| 
+| POST |/concert/wait/register| 대기열 등록| 
 
 <b>Request</b>
 ```https request
