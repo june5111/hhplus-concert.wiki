@@ -1,15 +1,5 @@
 ## Concert API
-| Method | URI                                                          | description         |
-|-----|--------------------------------------------------------------|-----------------------|
-| POST | [/concert/wait/register](#1-대기열-등록)                       | 대기열 등록                |              
-| GET | [/concert/wait/status/{userId}](#2-대기열-상태-조회)             | 대기 상태 조회             |
-| GET | [/concert/reservation/dates](#3-예약-가능한-콘서트-조회)               | 예약 가능한 콘서트와 날짜 조회 |
-| GET | [/concert/{concertOptionId}/reservation/seats](#4-콘서트-좌석-조회) | 예약 가능한 좌석 정보 조회   |
-| POST | [/concert/reservation](#5-콘서트-좌석-예약)                         | 콘서트 예약                |
-|POST| [/concert/payment](#6-결재)                                    | 결제                 |
-|PATCH| [/point](#7-포인트-충전)                                          | 포인트 충전                |
-|GET| [/point/{userId}](#8-포인트-조회)                                 | 포인트 조회                |
---------------------------------------------------------------------------
+
 ### 1. 대기열 등록
 콘서트 예약을 위해 사용자를 대기열에 등록.
 
